@@ -1,0 +1,10 @@
+vendor/
+build*/
+sdkconfig
+sdkconfig.old
+lab_config.h
+ca.crt
+runs/
+dependencies.lock
+managed_components/
+build-output.log

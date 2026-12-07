@@ -1,5 +1,7 @@
 # MQTT Transport Benchmark
 
+**Đo trên hai ESP32-S3:** xem [hướng dẫn firmware, dựng broker và chạy S1/S2 từng bước](esp/README.md). Các lệnh dưới đây dành cho bộ đo Linux.
+
 Bộ công cụ thực nghiệm so sánh MQTT 3.1.1 theo ba cấu hình: MQTT/TCP không mã hóa, MQTT/TCP + TLS 1.3 và MQTT/QUIC có TLS 1.3 tích hợp. TLS trong cấu hình MQTT/TLS chạy trên TCP; đây là ba cấu hình đo, không phải ba giao thức vận chuyển độc lập. Dự án đo hai khía cạnh: thời gian thiết lập kết nối MQTT và khả năng chuyển bản tin từ publisher đến collector.
 
 ## Mô hình thí nghiệm
